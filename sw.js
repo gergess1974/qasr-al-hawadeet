@@ -3,14 +3,14 @@
    مهم: لا يحذف إلا الكاشات التي تبدأ بـ qasr- لأن تطبيقات جرجس الأخرى
    (دفتر، سراج، تاريخ الكنيسة…) تتشارك نفس النطاق gergess1974.github.io.
    عند أي تحديث للصفحة: غيّر VERSION من 'v1' إلى 'v2' وهكذا. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'qasr-al-hawadeet-' + VERSION;
 const PREFIX = 'qasr-';
 
 /* الأساسي: لو غاب واحد منهما يفشل التثبيت كله */
 const CORE = ['./', './index.html'];
 /* الباقي: يُخزَّن كل ملف على حدة، فلو نقص ملف لا يتوقف التطبيق */
-const EXTRA = ['./manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const EXTRA = ['./manifest.webmanifest', './icon-192-c16b4e50.png', './icon-512-14631f07.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
